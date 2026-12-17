@@ -1,0 +1,72 @@
+{
+  "id": "u1797500511235-01",
+  "name": "참고구마 스틱",
+  "foodType": "과자 (유탕처리식품)",
+  "topIngredients": [
+    "고구마 (81.5%)",
+    "식용유(팜유)",
+    "식염"
+  ],
+  "ingredients": "고구마 (81.5%), 식용유(팜유), 식염, 감미료(아세설팜칼륨)",
+  "allergens": [
+    "땅콩",
+    "계란",
+    "새우"
+  ],
+  "storage": "직사광선과 습기찬 곳을",
+  "cautions": [
+    "치아가 약하신 분들은 주의해서 드시기 바랍니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 515,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "187mg",
+        "percent": "9%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "69.3g",
+        "percent": "21%"
+      },
+      {
+        "name": "당류",
+        "amount": "6.6g",
+        "percent": "6.6%"
+      },
+      {
+        "name": "지방",
+        "amount": "26.4g",
+        "percent": "49%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "11.88g",
+        "percent": "79.2%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "0g",
+        "percent": "0%"
+      }
+    ]
+  },
+  "maker": "CV. MAKMUR JAYA ABADI",
+  "importer": "우비앤팜스",
+  "reportNo": null,
+  "packaging": "폴리에틸렌(내면)",
+  "shelfLifeMonths": 12,
+  "defaultWeightG": null
+}

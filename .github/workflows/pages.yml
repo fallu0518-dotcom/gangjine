@@ -1,22 +1,58 @@
 # main 에 올라오면(폰에서 올린 data/products-phone/*.json 포함) 빌드해서 GitHub Pages 로 올린다. (설계 9번)
+# 1) prune: 같은 과자(이름, 공백 제거) 기록이 3개를 넘으면 가장 오래된 폰 기록 파일을 git rm 해 main 에 커밋.
+#    지울 게 없으면 커밋하지 않는다. 그 사이 폰이 새 파일을 올려 push 가 밀리면 다시 받아 처음부터 계산한다.
+# 2) build: 그 뒤의 main 으로 빌드 · 시험 → Pages.
 # 그림 바꾸기(npm run img)는 여기서 돌리지 않는다. 빌드는 그림\ 의 결과만 읽는다.
 name: pages
 on:
   push:
     branches: [main]
   workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  build:
+  prune:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: 넘치는 폰 기록 지우기
+        shell: bash
+        run: |
+          set -u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            files="$(node prune.mjs)"
+            if [ -z "$files" ]; then echo "지울 기록 없음"; exit 0; fi
+            echo "$files"
+            printf '%s\n' "$files" | xargs -d '\n' git rm --quiet --ignore-unmatch --
+            if git diff --cached --quiet; then exit 0; fi
+            git commit --quiet -m "data: 같은 과자 기록 3개를 넘는 오래된 폰 기록 지움"
+            if git push --quiet origin HEAD:main; then exit 0; fi
+            echo "push 가 밀림(그 사이 새 기록) → 다시 받아 계산"
+            sleep $((i * 3))
+          done
+          exit 1
+  build:
+    needs: prune
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 26
@@ -30,6 +66,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

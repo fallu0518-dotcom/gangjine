@@ -2,14 +2,14 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { isPrintable, validateProduct } from './src/product.mjs';
-import { renderHome, renderNotFound, renderProduct, renderSnacks } from './src/render.mjs';
+import { isPrintable, keepRecent, validateProduct } from './src/product.mjs';
+import { renderHome, renderNotFound, renderProduct } from './src/render.mjs';
 import { findPics } from './src/pics.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
 
-/** products + products-phone 을 합친다(같은 id 는 products 가 이김). 검사에 떨어진 파일은 건너뛰고 알린다. */
+/** products + products-phone 을 합친다(같은 id 는 products 가 이김). 검사에 떨어진 파일은 건너뛰고 알린다. → [{ p, phone, file }] (file = data 기준 경로) */
 export function loadProducts(dataDir, warn = console.warn) {
   const byId = new Map();
   for (const sub of ['products', 'products-phone']) {
@@ -21,7 +21,7 @@ export function loadProducts(dataDir, warn = console.warn) {
       const r = validateProduct(raw);
       if (!r.ok) { warn(`건너뜀 ${sub}/${f}: ${r.errors.join(', ')}`); continue; }
       if (byId.has(r.value.id)) { if (sub === 'products-phone') warn(`건너뜀 ${sub}/${f}: 같은 id 가 products 에 있음`); continue; }
-      byId.set(r.value.id, r.value);
+      byId.set(r.value.id, { p: r.value, phone: sub === 'products-phone', file: `data/${sub}/${f}` });
     }
   }
   return [...byId.values()];
@@ -53,8 +53,11 @@ export function build({ dataDir = join(here, 'data'), picDir = join(here, '그�
   const ctx = { shop, home, images, pics, sales };
 
   const all = loadProducts(dataDir, warn);
-  const printable = all.filter(isPrintable).sort((a, b) => a.name.localeCompare(b.name, 'ko'));
-  for (const p of all.filter(p => !isPrintable(p))) warn(`페이지 안 만듦(확인 안 된 칸이 있음): ${p.id}`);
+  // 같은 과자는 기록 3개까지. 넘치는 오래된 것은 페이지를 내지 않는다(파일 지우기는 prune.mjs).
+  const { kept, dropped } = keepRecent(all);
+  for (const e of dropped) warn(`페이지 안 만듦(같은 과자 기록이 3개를 넘음): ${e.p.id}`);
+  const live = kept.map(e => e.p).filter(isPrintable);
+  for (const e of kept.filter(e => !isPrintable(e.p))) warn(`페이지 안 만듦(확인 안 된 칸이 있음): ${e.p.id}`);
 
   rmSync(out, { recursive: true, force: true });
   mkdirSync(join(out, 'assets'), { recursive: true });
@@ -66,19 +69,16 @@ export function build({ dataDir = join(here, 'data'), picDir = join(here, '그�
     for (const p of Object.values(pics)) copyFileSync(join(picDir, p.file), join(out, 'img', p.file));
   }
 
-  writeFileSync(join(out, 'index.html'), renderHome(ctx, printable));
-  mkdirSync(join(out, 'snacks'), { recursive: true });
-  writeFileSync(join(out, 'snacks', 'index.html'), renderSnacks(ctx, printable));
-  for (const p of printable) {
-    mkdirSync(join(out, 'p', p.id), { recursive: true });
-    writeFileSync(join(out, 'p', p.id, 'index.html'), renderProduct(ctx, p));
-  }
+  writeFileSync(join(out, 'index.html'), renderHome(ctx));
+  // 표시사항은 QR 로만 연다. 첫 페이지에서 p/ 로 가는 링크 · 품목 목록은 만들지 않는다.
+  const page = (p, html) => { mkdirSync(join(out, 'p', p.id), { recursive: true }); writeFileSync(join(out, 'p', p.id, 'index.html'), html); };
+  for (const p of live) page(p, renderProduct(ctx, p));
   writeFileSync(join(out, '404.html'), renderNotFound(ctx));
   writeFileSync(join(out, '.nojekyll'), '');
   const missing = Object.keys(images).filter(n => !pics[n]);
-  log(`첫 페이지 · 과자 목록 · 표시사항 ${printable.length}개 · 404 → ${out}`);
+  log(`첫 페이지 · 표시사항 ${live.length}개 · 404 → ${out}`);
   if (missing.length) log(`그림 없음(빈 자리로 냄): ${missing.join(' ')}`);
-  return { printable, pics };
+  return { live, dropped: dropped.map(e => e.p), pics };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) build();

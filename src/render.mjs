@@ -60,7 +60,7 @@ function doc(ctx, { title, description, root, page, body, base = '', script = fa
   const real = realBase(shop);
   const home = page === 'home';
   const to = hash => (home ? `#${hash}` : `${root}#${hash}`);
-  const snacksHref = home ? '#snacks' : page === 'snacks' ? './' : `${root}snacks/`;
+  const snacksHref = to('snacks');
   const desc = description || ctx.home.description;
   const og = real
     ? `\n<meta property="og:url" content="${esc(real + path)}">`
@@ -77,7 +77,7 @@ function doc(ctx, { title, description, root, page, body, base = '', script = fa
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">${base}
-<title>${esc(title)}</title>
+<title>${esc(title)}</title>${page === 'product' ? '\n<meta name="robots" content="noindex">' : ''}
 <meta name="description" content="${esc(desc)}">
 <meta name="theme-color" content="#2B2118">
 <meta property="og:type" content="website">
@@ -133,11 +133,7 @@ ${slides}
 </section>`;
 }
 
-function snackLink(root, p) {
-  return `<li><a class="snack" href="${root}p/${esc(p.id)}/"><span class="snack-name">${esc(p.name)}</span><small>원재료 · 영양정보 보기</small></a></li>`;
-}
-
-export function renderHome(ctx, products) {
+export function renderHome(ctx) {
   const { shop, home } = ctx;
   const root = './';
   const phone = phoneOf(shop);
@@ -181,10 +177,9 @@ ${dishes}
 ${drinks}
 </div></section>
 <section class="sec dark" id="snacks"><div class="shell snacks-in">
-<div class="snacks-head"><h2 class="sec-title">${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p></div>
 <figure class="wide-pic">${pic(ctx, root, 'snacks', { fallback: 'soban' })}</figure>
-${products.length ? `<ul class="snack-list">${products.slice(0, s.max || 4).map(p => snackLink(root, p)).join('')}</ul>` : ''}
-<p class="snacks-more"><a class="btn" href="${root}snacks/">과자 모두 보기</a></p>
+<div class="snacks-head"><h2 class="sec-title">${esc(s.title)}</h2><p class="lead">${esc(s.text)}</p>
+<p class="qr-note">${esc(s.qr)}</p></div>
 </div></section>
 <section class="sec" id="story"><div class="shell story-in">
 ${home.movedNotice ? `<p class="moved">${esc(home.movedText)}</p>\n` : ''}<figure class="wide-pic story-pic">${pic(ctx, root, 'story', { fallback: 'pat' })}</figure>
@@ -200,30 +195,6 @@ ${keeps ? `<ul class="keeps">${keeps}</ul>` : ''}</div>
 <table class="hours"><caption>영업 시간</caption><tbody>${h.table.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
 </div></section>`;
   return doc(ctx, { title: `${shop.name} — 밀양 옛날 팥빙수와 옛날 과자`, root, page: 'home', body, script: true });
-}
-
-export function renderSnacks(ctx, products) {
-  const { shop, sales } = ctx;
-  const root = '../';
-  const cards = products.map(p => {
-    const img = typeof p.image === 'string' && /^[\w-]+\.(webp|jpg|png)$/.test(p.image)
-      ? `<img class="snack-img" src="${root}img/${esc(p.image)}" alt="" loading="lazy" decoding="async">` : '';
-    const al = p.allergens.length ? `<ul class="pills pills-al" aria-label="알레르기">${p.allergens.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : '';
-    const sale = sales[p.id] && sales[p.id].open && typeof sales[p.id].price === 'number'
-      ? `<p class="card-sale">${esc(sales[p.id].unit || '')} ${esc(sales[p.id].price.toLocaleString('ko-KR'))}원</p>` : '';
-    return `<li><a class="snack-card" href="${root}p/${esc(p.id)}/">${img}<h2 class="snack-card-name">${esc(p.name)}</h2>
-<p class="snack-type">${esc(p.foodType)}</p>${al}${sale}<span class="more">표시사항 보기</span></a></li>`;
-  }).join('\n');
-  const body = `<section class="sec"><div class="shell">
-<h1 class="sec-title">옛날 과자</h1>
-<p class="lead">봉지에 붙은 QR 을 찍으면 이 표시사항이 열립니다.</p>
-<figure class="wide-pic low-pic">${pic(ctx, root, 'snacks', { fallback: 'soban' })}</figure>
-<ul class="snack-grid">
-${cards}
-</ul>
-<p class="soon">온라인 판매를 준비하고 있습니다.</p>
-</div></section>`;
-  return doc(ctx, { title: `옛날 과자 — ${shop.name}`, description: `${shop.name}에서 소분해 파는 옛날 과자와 표시사항.`, root, page: 'snacks', body, path: 'snacks/' });
 }
 
 function info(title, value) {
@@ -256,7 +227,7 @@ ${info('포장재질', p.packaging)}
 <aside class="shopnote">
 <div class="shopnote-pic">${pic(ctx, root, 'pat', { fallback: 'pat' })}</div>
 <p class="shopnote-text">${esc(shop.name)} · ${esc(shortAddress(shop.address))}</p>
-<div class="actions"><a class="btn" href="${root}">가게 구경하기</a><a class="btn ghost" href="${root}snacks/">다른 과자 보기</a></div>
+<div class="actions"><a class="btn" href="${root}">가게 구경하기</a></div>
 </aside>
 </div>`;
   return doc(ctx, { title: `${p.name} 표시사항 — ${shop.name}`, description: `${p.name} 원재료명 · 알레르기 · 영양정보`, root, page: 'product', body, path: `p/${p.id}/` });
@@ -275,10 +246,10 @@ export function renderNotFound(ctx) {
     ? `\n<base href="${esc(real)}">`
     : `\n<script>(function(){var b=${JSON.stringify(basePath).replace(/</g, '\\u003c')},p=location.pathname,m=p.match(/^(.*\\/)p\\/[^/]+\\/?$/);document.write('<base href="'+(m?m[1]:p.indexOf(b)===0?b:'/')+'">')})()</script>`;
   const body = `<section class="sec"><div class="shell narrow">
-<h1 class="sec-title">아직 열리지 않는 주소입니다</h1>
-<p class="lead">표시사항을 올리는 중입니다. 잠시 뒤 다시 열어 주세요. 그 전에는 봉지의 라벨을 봐 주세요.</p>
+<h1 class="sec-title">찾는 페이지가 없습니다</h1>
+<p class="lead">표시사항을 찾을 수 없습니다. 봉지의 라벨을 봐 주세요. 방금 등록한 과자라면 1~2분 뒤 다시 열어 주세요.</p>
 <p class="addr addr-small">${esc(shop.name)}<br>${esc(shop.address)}</p>
-<div class="actions"><a class="btn" href="./">첫 페이지로</a><a class="btn ghost" href="./snacks/">옛날 과자 보기</a></div>
+<div class="actions"><a class="btn" href="./">첫 페이지로</a><a class="btn ghost" href="./#visit">오시는 길</a></div>
 </div></section>`;
   return doc(ctx, { title: `찾는 페이지가 없습니다 — ${shop.name}`, root: './', page: '404', body, base });
 }

@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from '../build.mjs';
+import { overflowFiles } from '../prune.mjs';
 
 const here = fileURLToPath(new URL('..', import.meta.url));
 const tmp = mkdtempSync(join(tmpdir(), 'gangjine-'));
@@ -21,10 +22,17 @@ writeFileSync(join(data, 'products-phone', 'bad.json'), JSON.stringify({ id: 'ba
 writeFileSync(join(data, 'products-phone', 'broken.json'), '{ 아님');
 writeFileSync(join(data, 'products-phone', 'u1734400000001-01.json'), JSON.stringify({ ...good, id: 'u1734400000001-01', storage: null }));
 writeFileSync(join(data, 'products-phone', 'dup.json'), JSON.stringify({ ...good, name: '덮어쓰기 시도' }));
+// 같은 과자(이름, 공백 제거) 기록 5개: products 1 + phone 4(시각 순서 뒤섞음) → 새것 3개만 남는다
+const gb = (dir, id, name, allergens) => writeFileSync(join(data, dir, `${id}.json`), JSON.stringify({ ...good, id, name, allergens }));
+gb('products', 'old-geonbbang-01', '옛날 건빵', ['우유']);
+gb('products-phone', 'u1734400000003-01', '옛날건빵', ['대두']);
+gb('products-phone', 'u1734400000007-01', '옛날 건 빵', ['땅콩']);
+gb('products-phone', 'u1734400000002-01', '옛날건빵', ['메밀']);
+gb('products-phone', 'u1734400000005-01', ' 옛날건빵', ['호두']);
 
 const out = join(tmp, 'dist');
 const warns = [];
-const { printable } = build({ dataDir: data, picDir: join(tmp, '그림-없음'), out, log: () => {}, warn: m => warns.push(m) });
+const { live, dropped } = build({ dataDir: data, picDir: join(tmp, '그림-없음'), out, log: () => {}, warn: m => warns.push(m) });
 
 test('틀린 파일은 건너뛰고 빌드는 계속된다', () => {
   assert.ok(warns.some(w => w.includes('bad.json')));
@@ -42,10 +50,29 @@ test('같은 id 는 products 가 이긴다', () => {
   assert.ok(!h.includes('덮어쓰기 시도'));
 });
 test('필요한 파일이 모두 있다', () => {
-  for (const f of ['index.html', 'snacks/index.html', '404.html', 'assets/site.css', 'assets/site.js', 'assets/fonts/fonts.css', 'assets/paper.webp', 'assets/seal.webp', 'assets/soban.webp'])
+  for (const f of ['index.html', '404.html', 'assets/site.css', 'assets/site.js', 'assets/fonts/fonts.css', 'assets/paper.webp', 'assets/seal.webp', 'assets/soban.webp'])
     assert.ok(existsSync(join(out, f)), f);
   assert.ok(!existsSync(join(out, 'img')));
-  assert.equal(printable.length, readdirSync(join(out, 'p')).length);
+  assert.ok(!existsSync(join(out, 'snacks')));
+  assert.equal(live.length, readdirSync(join(out, 'p')).length);
+});
+const read = id => readFileSync(join(out, 'p', id, 'index.html'), 'utf8');
+test('같은 과자는 새것 3개까지 각자 자기 페이지에 자기 정보', () => {
+  assert.ok(read('u1734400000007-01').includes('땅콩 함유'));
+  assert.ok(read('u1734400000005-01').includes('호두 함유'));
+  assert.ok(read('u1734400000003-01').includes('대두 함유'));
+});
+test('4개째부터 제일 오래된 것은 페이지가 없다(products 가 가장 오래됨, 그다음 시각이 작은 phone)', () => {
+  assert.deepEqual(dropped.map(p => p.id).sort(), ['old-geonbbang-01', 'u1734400000002-01']);
+  for (const id of ['old-geonbbang-01', 'u1734400000002-01']) assert.ok(!existsSync(join(out, 'p', id)), id);
+});
+test('자동 빌드가 지울 파일은 넘치는 폰 기록뿐(products 파일은 안 지움)', () => {
+  assert.deepEqual(overflowFiles(data), ['data/products-phone/u1734400000002-01.json']);
+  assert.deepEqual(overflowFiles(join(here, 'data')), []);
+});test('첫 페이지에는 표시사항 링크 · 과자 이름이 없다', () => {
+  const h = readFileSync(join(out, 'index.html'), 'utf8');
+  assert.doesNotMatch(h, /href="(?!https?:)[^"]*p\//);
+  for (const p of [...live, ...dropped]) assert.ok(!h.includes(p.name.replace(/</g, '&lt;')), p.name);
 });
 
 function htmlFiles(dir) {

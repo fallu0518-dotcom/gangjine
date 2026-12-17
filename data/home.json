@@ -5,7 +5,7 @@
     { "image": "kong", "big": "콩빙수", "line": "단맛보다 고소한 맛이 먼저", "button": "콩빙수 보기", "href": "#kong" },
     { "image": "kkae", "big": "깨빙수", "line": "숟가락을 들면 깨 향부터", "button": "깨빙수 보기", "href": "#kkae" },
     { "image": "juk", "big": "단팥죽", "line": "찬 바람 부는 날엔 뜨끈한 팥 한 그릇", "button": "단팥죽 보기", "href": "#juk" },
-    { "image": "snacks", "big": "옛날 과자", "line": "나가는 길에 한 봉지", "button": "과자 보기", "href": "snacks/" }
+    { "image": "snacks", "big": "옛날 과자", "line": "나가는 길에 한 봉지", "button": "과자 보기", "href": "#snacks" }
   ],
   "hours": {
     "open": "11:00",
@@ -53,7 +53,7 @@
   "snacks": {
     "title": "나가는 길에 한 봉지",
     "text": "빙수 먹고 일어나는 길에 옛날 과자를 골라 가세요. 과자만 사러 오셔도 됩니다.",
-    "max": 4
+    "qr": "봉지의 QR 을 찍으면 원재료·알레르기를 볼 수 있습니다."
   },
   "story": {
     "title": "팥 한 그릇에 옛날 그 맛",

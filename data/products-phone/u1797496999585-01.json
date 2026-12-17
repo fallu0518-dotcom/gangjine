@@ -1,0 +1,72 @@
+{
+  "id": "u1797496999585-01",
+  "name": "초코칩 5.14%",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루(밀:미국산",
+    "호주산)",
+    "설탕"
+  ],
+  "ingredients": "밀가루(밀:미국산, 호주산), 설탕, 식물성유지(팜유:말레이시아산), 게이사아산), d-토코페롤(혼합형)}, 코코아분말, 옥수수전분(외국산), 유청분말(우유), 대두레시틴(인도네시아산), 유청, 정제소금, 산도조절제1, 산도조절제2, 유화제, 합성향료(밀크향)",
+  "allergens": [
+    "밀",
+    "우유",
+    "대두 함유"
+  ],
+  "storage": "직사광선 및 습기를 피해 진열하시고, 유통중 변질품은 구입상점 및 본사에서 항상 교환해 드립니다.",
+  "cautions": [
+    "이 제품은 계란, 땅콩,쇠고기를 사용한 제품과 같은 제조시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 490,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "210 mg",
+        "percent": "11 %"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "68 g",
+        "percent": "21 %"
+      },
+      {
+        "name": "당류",
+        "amount": "24 g",
+        "percent": "24 %"
+      },
+      {
+        "name": "지방",
+        "amount": "21 g",
+        "percent": "39 %"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "11 g",
+        "percent": "73 %"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "5 mg",
+        "percent": "2 %"
+      },
+      {
+        "name": "단백질",
+        "amount": "7 g",
+        "percent": "13 %"
+      }
+    ]
+  },
+  "maker": null,
+  "importer": null,
+  "reportNo": "1995046407037",
+  "packaging": "폴리에틸렌(포장내면)",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

@@ -1,0 +1,71 @@
+{
+  "id": "u1797494120785-01",
+  "name": "생강대롱",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "밀가루(밀:미국산,호주산)",
+    "식용유[팜올레인유(말레이시아산)]",
+    "설탕"
+  ],
+  "ingredients": "밀가루(밀:미국산,호주산),식용유[팜올레인유(말레이시아산)],설탕,물엿,쌀(국내산)1%,생강(국내산)0.8%,젤라틴,천일염,생이스트,산도조절제",
+  "allergens": [
+    "밀"
+  ],
+  "storage": "직사광선과 습기찬 곳을 피하여 서늘한 곳에 보관하여 주십시오.",
+  "cautions": [
+    "이 제품은 쇠고기를 사용한 제품과 같은 제조시설에서 제조하고 있습니다.",
+    "내용물의 파손을 막기 위해 질소주입 포장을 하였습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 482,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "177 mg",
+        "percent": "9 %"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "73 g",
+        "percent": "23 %"
+      },
+      {
+        "name": "당류",
+        "amount": "18 g",
+        "percent": "18 %"
+      },
+      {
+        "name": "지방",
+        "amount": "18 g",
+        "percent": "33 %"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "8 g",
+        "percent": "53 %"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0 mg",
+        "percent": "0 %"
+      },
+      {
+        "name": "단백질",
+        "amount": "7 g",
+        "percent": "13 %"
+      }
+    ]
+  },
+  "maker": "스위티코리아(주)/경북 경산시 남천면 경산로 2길 92",
+  "importer": null,
+  "reportNo": "2000056021029",
+  "packaging": "폴리프로필렌(내면)",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

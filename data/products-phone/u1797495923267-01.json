@@ -1,0 +1,68 @@
+{
+  "id": "u1797495923267-01",
+  "name": "구운참깨스틱",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루",
+    "참마가루 29%",
+    "참깨 28.5%"
+  ],
+  "ingredients": "밀가루, 참마가루 29%, 참깨 28.5%, 맥아당, 정제수, 팜유, 정제소금",
+  "allergens": [
+    "밀"
+  ],
+  "storage": "직사광선을 피해 건냉한 곳에 보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 328,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "98mg",
+        "percent": "5%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "41g",
+        "percent": "13%"
+      },
+      {
+        "name": "당류",
+        "amount": "8g",
+        "percent": "8%"
+      },
+      {
+        "name": "지방",
+        "amount": "12g",
+        "percent": "22%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "14g",
+        "percent": "25%"
+      }
+    ]
+  },
+  "maker": "HENAN MAOYUAN FOOD CO.,LTD",
+  "importer": "㈜원푸드",
+  "reportNo": null,
+  "packaging": "알루미늄 (내면)",
+  "shelfLifeMonths": 18,
+  "defaultWeightG": null
+}

@@ -1,0 +1,10 @@
+{
+  "pat": { "alt": "흰 얼음 위에 삶은 팥과 콩가루, 떡, 아몬드를 올린 팥빙수 한 그릇", "staged": true },
+  "kong": { "alt": "흰 얼음 위를 노란 콩가루가 덮은 콩빙수 한 그릇", "staged": true },
+  "kkae": { "alt": "흰 얼음 위에 검은깨 가루를 덮은 깨빙수 한 그릇", "staged": true },
+  "juk": { "alt": "새알심을 넣은 단팥죽 한 그릇", "staged": true },
+  "smoothie": { "alt": "딸기, 키위, 블루베리 스무디 세 잔", "staged": true },
+  "snacks": { "alt": "나무 소반에 담은 옛날 과자 여러 가지", "staged": true },
+  "story": { "alt": "나무 주걱으로 뜬 갓 삶은 통팥", "staged": true },
+  "og": { "alt": "강지네 옛날팥빙수의 팥빙수 한 그릇", "staged": true }
+}

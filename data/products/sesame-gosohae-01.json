@@ -1,0 +1,30 @@
+{
+  "id": "sesame-gosohae-01",
+  "name": "참깨고소해",
+  "foodType": "과자",
+  "topIngredients": ["밀가루(밀:미국산, 호주산)", "팜올레인유(말레이시아산)", "설탕"],
+  "ingredients": "밀가루(밀:미국산, 호주산), 팜올레인유(말레이시아산), 설탕, 쇼트닝[팜유(말레이시아산), d-토코페롤(혼합형)], 물엿, 기타과당, 볶음참깨(중국산), 함수결정포도당, 정제소금, 코코넛분말(필리핀산), 산도조절제1, 산도조절제2, 유청, 이스트, 합성향료(시즈닝오일), 효소제",
+  "allergens": ["밀", "우유", "대두"],
+  "storage": "직사광선 및 습기를 피해 진열",
+  "cautions": ["이 제품은 계란, 땅콩, 쇠고기를 사용한 제품과 같은 제조시설에서 제조하고 있습니다."],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 535,
+    "rows": [
+      { "name": "나트륨", "amount": "510mg", "percent": "26%" },
+      { "name": "탄수화물", "amount": "59g", "percent": "18%" },
+      { "name": "당류", "amount": "12g", "percent": "12%" },
+      { "name": "지방", "amount": "29g", "percent": "54%" },
+      { "name": "트랜스지방", "amount": "0g", "percent": null },
+      { "name": "포화지방", "amount": "11g", "percent": "73%" },
+      { "name": "콜레스테롤", "amount": "3mg", "percent": "1%" },
+      { "name": "단백질", "amount": "9g", "percent": null }
+    ]
+  },
+  "maker": "주식회사 신흥제과 (충남 논산시 연산면 선비로482-62)",
+  "importer": null,
+  "reportNo": "1995046407032",
+  "packaging": "폴리에틸렌(포장내면)",
+  "shelfLifeMonths": null,
+  "defaultWeightG": 300
+}

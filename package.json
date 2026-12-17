@@ -1,0 +1,19 @@
+{
+  "name": "gangjine-homepage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node sync.mjs",
+    "img": "node img.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/gowun-dodum": "5.3.1",
+    "@fontsource/nanum-myeongjo": "5.3.1"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}

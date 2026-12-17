@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.claude/
+/*.md
+그림/원본/
+그림/시안/

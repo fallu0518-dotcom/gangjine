@@ -1,0 +1,71 @@
+{
+  "id": "u1797510046839-01",
+  "name": "동전전병(청색)",
+  "foodType": "과자류",
+  "topIngredients": [
+    "밀가루(밀 : 미국, 호주) 47.5%",
+    "설탕",
+    "포도당"
+  ],
+  "ingredients": "밀가루(밀 : 미국, 호주) 47.5%, 설탕, 포도당, 식물성크림<식물성유지[팜유(말레이시아)], 유청분말[우유]>, 마가린(대두), 탄산수소암모늄, 건파래(국산) 0.5%, 정제수",
+  "allergens": [
+    "땅콩",
+    "호두",
+    "새우",
+    "계란"
+  ],
+  "storage": "실온보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 143,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "28g",
+        "percent": "25%"
+      },
+      {
+        "name": "단백질",
+        "amount": "2.5g",
+        "percent": "12%"
+      },
+      {
+        "name": "지방",
+        "amount": "2.5g",
+        "percent": "15%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "15mg",
+        "percent": "2.20%"
+      },
+      {
+        "name": "트랜스지방산",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0.12mg",
+        "percent": "0.10%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "1.2g",
+        "percent": "23%"
+      },
+      {
+        "name": "당류",
+        "amount": "14mg",
+        "percent": null
+      }
+    ]
+  },
+  "maker": "호 산 제 과",
+  "importer": null,
+  "reportNo": "2001031118918",
+  "packaging": null,
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

@@ -1,0 +1,72 @@
+{
+  "id": "u1797496455742-01",
+  "name": "순두부과자",
+  "foodType": "과자류(유탕처리식품)",
+  "topIngredients": [
+    "중력밀가루(미국, 중국, 캐나다)",
+    "호두(100%)",
+    "백설탕"
+  ],
+  "ingredients": "중력밀가루(미국, 중국, 캐나다)30%, 호두(100%), 백설탕, 계란, 소금, 깨(인도산), 옥수수유, 생강균말(페루산), 두부(대두100%외국산:미국,국산,호주;밀100%)40%",
+  "allergens": [
+    "밀",
+    "계란",
+    "대두"
+  ],
+  "storage": "직사광선을 피하고 건냉한곳에 보관",
+  "cautions": [
+    "이 제품은 계란, 대두를 함유한 원재료를 사용한 제품과 같은 제조시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 517,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "400 mg",
+        "percent": "20 %"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "65 g",
+        "percent": "20 %"
+      },
+      {
+        "name": "당류",
+        "amount": "10 g",
+        "percent": "10 %"
+      },
+      {
+        "name": "지방",
+        "amount": "25 g",
+        "percent": "50 %"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "10 g",
+        "percent": "67 %"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "5 mg 미만",
+        "percent": "1 %"
+      },
+      {
+        "name": "단백질",
+        "amount": "8 mg",
+        "percent": "13 %"
+      }
+    ]
+  },
+  "maker": "리치식품",
+  "importer": null,
+  "reportNo": "20101563134",
+  "packaging": "폴리에틸렌(포장내면)",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

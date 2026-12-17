@@ -1,0 +1,72 @@
+{
+  "id": "u1797499276440-01",
+  "name": "황금메밀칩",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "메밀가루 40%",
+    "밀가루",
+    "대두유"
+  ],
+  "ingredients": "메밀가루 40%, 밀가루, 대두유, 옥수수전분, (유전자변형 옥수수 함유 가능성 있음), 밀가루, 포도당, 정제수, 정제소금, 탄산나트륨(팽창제), 탄산수소나트륨(팽창제), 글루코노-δ-락톤(산도조절제), 탄산칼슘(팽창제), 글리세린지방산에스테르(유화제)",
+  "allergens": [
+    "밀",
+    "메밀",
+    "대두"
+  ],
+  "storage": "직사광선을 피해 건조한 곳에 보관",
+  "cautions": [
+    "유전자변형 옥수수 함유 가능성 있음"
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 286,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "37mg",
+        "percent": "2%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "24g",
+        "percent": "7%"
+      },
+      {
+        "name": "당류",
+        "amount": "2g",
+        "percent": "2%"
+      },
+      {
+        "name": "지방",
+        "amount": "18g",
+        "percent": "33%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "7g",
+        "percent": "13%"
+      }
+    ]
+  },
+  "maker": "HENAN KANGJI FOOD CO.,LTD.",
+  "importer": "파원푸드",
+  "reportNo": null,
+  "packaging": "종이상자, 알미늄(내면)",
+  "shelfLifeMonths": 18,
+  "defaultWeightG": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "u1797500231681-01",
+  "name": "찹쌀 누룽지",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "찹쌀 72.8%",
+    "팜유",
+    "옥수수전분(유전자변형옥수수포함가능성이있음)"
+  ],
+  "ingredients": "찹쌀 72.8%, 팜유, 옥수수전분(유전자변형옥수수포함가능성이있음), 정제소금",
+  "allergens": [
+    "땅콩",
+    "계란",
+    "새우"
+  ],
+  "storage": "직사광선을 피하고 서늘한 곳에 보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 502.6,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "277mg",
+        "percent": "14%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "70.2g",
+        "percent": "22%"
+      },
+      {
+        "name": "당류",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "지방",
+        "amount": "21.8g",
+        "percent": "40%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "10.1g",
+        "percent": "67%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "6.4g",
+        "percent": "12%"
+      }
+    ]
+  },
+  "maker": "HENAN FUYAO FOOD CO.,LTD",
+  "importer": "주식회사 송산제과",
+  "reportNo": null,
+  "packaging": "내포장-폴리에틸렌(PE)",
+  "shelfLifeMonths": 12,
+  "defaultWeightG": null
+}

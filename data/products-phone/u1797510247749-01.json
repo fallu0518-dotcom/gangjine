@@ -1,0 +1,68 @@
+{
+  "id": "u1797510247749-01",
+  "name": "왕소라형",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "밀가루(미국산, 호주산/국내가공)",
+    "옥배유{외국산(미국, 브라질, 러시아 등)}",
+    "설탕"
+  ],
+  "ingredients": "밀가루(미국산, 호주산/국내가공), 옥배유{외국산(미국, 브라질, 러시아 등)}, 설탕, 물엿, 함수결정포도당, 베이킹파우더(팽창제), 정제염(국내산), 중탄산암모늄",
+  "allergens": [
+    "밀"
+  ],
+  "storage": "실온보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 450,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "200mg",
+        "percent": "10%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "77g",
+        "percent": "22%"
+      },
+      {
+        "name": "당류",
+        "amount": "17g",
+        "percent": "17%"
+      },
+      {
+        "name": "지방",
+        "amount": "12g",
+        "percent": "24%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "1.3g",
+        "percent": "9%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "8g",
+        "percent": "15%"
+      }
+    ]
+  },
+  "maker": null,
+  "importer": null,
+  "reportNo": "199501881174",
+  "packaging": "폴리에틸렌",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

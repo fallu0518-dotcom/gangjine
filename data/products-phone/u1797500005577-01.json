@@ -1,0 +1,69 @@
+{
+  "id": "u1797500005577-01",
+  "name": "새싹보리여주환금메달칩",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "쓴메밀20.35%",
+    "새싹보리일분말17.27%",
+    "원유"
+  ],
+  "ingredients": "쓴메밀20.35%, 새싹보리일분말17.27%, 원유, 밀가루, 여주분말14.45%, 옥수수전분(유전자변형 옥수수포함가능성있음), 카사바, 옥수수가루(유전자변형옥수수포함가능성 있음), 백설탕, 정제소금, 탄산칼슘, 탄산나트륨, 탄산수소나트륨, 탄산수소암모늄, 착색료(정제소금, 식용색소황색제4호, 식용색소 청색제1호)",
+  "allergens": [
+    "메밀",
+    "밀"
+  ],
+  "storage": "직사광선을 피하고 서늘한 곳에 보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 443.9,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "313mg",
+        "percent": "16%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "77.1g",
+        "percent": "24%"
+      },
+      {
+        "name": "당류",
+        "amount": "5g",
+        "percent": "5%"
+      },
+      {
+        "name": "지방",
+        "amount": "12.5g",
+        "percent": "23%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "3.8g",
+        "percent": "26%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "6.2g",
+        "percent": "11%"
+      }
+    ]
+  },
+  "maker": "주식회사 솔산제과",
+  "importer": "주식회사 솔산제과",
+  "reportNo": null,
+  "packaging": "내포장-폴리에틸렌(PE)",
+  "shelfLifeMonths": 9,
+  "defaultWeightG": null
+}

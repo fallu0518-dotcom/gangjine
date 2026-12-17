@@ -1,0 +1,68 @@
+{
+  "id": "u1797499463673-01",
+  "name": "구운쌀강정",
+  "foodType": "과자",
+  "topIngredients": [
+    "쌀78.5%",
+    "맥아시럽",
+    "땅콩"
+  ],
+  "ingredients": "쌀78.5%, 맥아시럽, 땅콩, 설탕, 검은깨, 팜유",
+  "allergens": [
+    "땅콩"
+  ],
+  "storage": "직사광선을 피하고 서늘한 곳에 보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 381.1,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "9 mg",
+        "percent": "0%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "88 g",
+        "percent": "27%"
+      },
+      {
+        "name": "당류",
+        "amount": "19.8 g",
+        "percent": "20%"
+      },
+      {
+        "name": "지방",
+        "amount": "1.5 g",
+        "percent": "3%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0 g",
+        "percent": "0%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0 mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "3.9 g",
+        "percent": "7%"
+      }
+    ]
+  },
+  "maker": "주식회사 송산제과",
+  "importer": null,
+  "reportNo": null,
+  "packaging": "내포장-폴리에틸렌(PE)",
+  "shelfLifeMonths": 12,
+  "defaultWeightG": null
+}

@@ -82,7 +82,7 @@ function doc(ctx, { title, description, root, page, body, base = '', script = fa
 <meta name="theme-color" content="#2B2118">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="${esc(shop.name)}">
+<meta property="og:site_name" content="${esc(brandOf(shop))}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">${og}
 <link rel="icon" href="${root}assets/seal.webp" type="image/webp">
@@ -92,13 +92,13 @@ function doc(ctx, { title, description, root, page, body, base = '', script = fa
 <body class="page-${page}${dock ? ' has-dock' : ''}">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top${page === 'product' ? ' top-slim' : ''}"><div class="shell top-in">
-<a class="mark" href="${root}"><span class="seal" aria-hidden="true"></span>${esc(shop.name)}</a>${nav}
+<a class="mark" href="${root}"><span class="seal" aria-hidden="true"></span>${esc(brandOf(shop))}</a>${nav}
 </div></header>
 <main id="main">
 ${body}
 </main>
 <footer class="foot"><div class="shell">
-${page === 'product' ? '<h2 class="foot-title">소분업소</h2>\n' : ''}<p class="foot-name">${esc(shop.name)}</p>
+${page === 'product' ? '<h2 class="foot-title">소분업소</h2>\n' : ''}<p class="foot-name">${esc(page === 'product' ? shop.name : brandOf(shop))}</p>
 <p>${esc(shop.address)}${phone ? `<br><a href="${esc(telOf(phone))}">${esc(phone)}</a>` : ''}</p>
 <p class="foot-small">부정·불량식품 신고는 국번없이 1399</p>
 </div></footer>${dock}${script ? `\n<script src="${root}assets/site.js" defer></script>` : ''}
@@ -194,7 +194,7 @@ ${keeps ? `<ul class="keeps">${keeps}</ul>` : ''}</div>
 <div class="actions">${phone ? `<a class="btn" href="${esc(telOf(phone))}">전화 걸기</a>` : ''}<a class="btn${phone ? ' ghost' : ''}" href="${esc(maps.naver)}"${extAttr}>네이버 지도</a><a class="btn ghost" href="${esc(maps.kakao)}"${extAttr}>카카오맵</a></div>
 <table class="hours"><caption>영업 시간</caption><tbody>${h.table.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
 </div></section>`;
-  return doc(ctx, { title: `${shop.name} — 밀양 옛날 팥빙수와 옛날 과자`, root, page: 'home', body, script: true });
+  return doc(ctx, { title: `${brandOf(shop)} — 밀양 옛날 팥빙수와 옛날 과자`, root, page: 'home', body, script: true });
 }
 
 function info(title, value) {
@@ -248,8 +248,11 @@ export function renderNotFound(ctx) {
   const body = `<section class="sec"><div class="shell narrow">
 <h1 class="sec-title">찾는 페이지가 없습니다</h1>
 <p class="lead">표시사항을 찾을 수 없습니다. 봉지의 라벨을 봐 주세요. 방금 등록한 과자라면 1~2분 뒤 다시 열어 주세요.</p>
-<p class="addr addr-small">${esc(shop.name)}<br>${esc(shop.address)}</p>
+<p class="addr addr-small">${esc(brandOf(shop))}<br>${esc(shop.address)}</p>
 <div class="actions"><a class="btn" href="./">첫 페이지로</a><a class="btn ghost" href="./#visit">오시는 길</a></div>
 </div></section>`;
-  return doc(ctx, { title: `찾는 페이지가 없습니다 — ${shop.name}`, root: './', page: '404', body, base });
+  return doc(ctx, { title: `찾는 페이지가 없습니다 — ${brandOf(shop)}`, root: './', page: '404', body, base });
 }
+
+/** 가게 이름(머리말·빙수 소개). 소분업소 이름(shop.name, 앱과 같음)과 다를 수 있다. */
+function brandOf(shop) { return shop.brand || shop.name; }

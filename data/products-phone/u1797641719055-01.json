@@ -1,0 +1,69 @@
+{
+  "id": "u1797641719055-01",
+  "name": "누룽지맛",
+  "foodType": "과자(유탕처리식품)",
+  "topIngredients": [
+    "밀가루(미국산, 캐나다산) 73%",
+    "식용유(대두유 [외국산: 아르헨티나, 미국, 베트남 등, 옥배유 [외국산: 헝가리, 세르비아, 러시아 등, 하늘타류, 해바라기]) 17%",
+    "설탕 9.5%"
+  ],
+  "ingredients": "밀가루(미국산, 캐나다산) 73%, 식용유(대두유 [외국산: 아르헨티나, 미국, 베트남 등, 옥배유 [외국산: 헝가리, 세르비아, 러시아 등, 하늘타류, 해바라기]) 17%, 설탕 9.5%, 천일염 0.5%",
+  "allergens": [
+    "밀",
+    "대두"
+  ],
+  "storage": "실온보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 125,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "21g",
+        "percent": "6%"
+      },
+      {
+        "name": "당류",
+        "amount": "3.6g",
+        "percent": "4%"
+      },
+      {
+        "name": "단백질",
+        "amount": "3.7g",
+        "percent": "6%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "122mg",
+        "percent": "6%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.24g",
+        "percent": "1%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "지방",
+        "amount": "3g",
+        "percent": "6%"
+      }
+    ]
+  },
+  "maker": "조은식품",
+  "importer": null,
+  "reportNo": "2003014438062",
+  "packaging": null,
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

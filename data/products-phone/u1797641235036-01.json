@@ -1,0 +1,73 @@
+{
+  "id": "u1797641235036-01",
+  "name": "이브콘",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "옥분(외국산: 호주, 러시아, 브라질 등)",
+    "미강유(태국산)",
+    "설탕"
+  ],
+  "ingredients": "옥분(외국산: 호주, 러시아, 브라질 등), 미강유(태국산), 설탕, 카놀라유(캐나다산), 식염, 정제(국내산), 고추분(중국산)",
+  "allergens": [
+    "계란",
+    "땅콩",
+    "호두",
+    "새우"
+  ],
+  "storage": "직사광선을 피하여 온도, 습도가 낮은 곳에 보관해 주시고, 개봉후 될수 있으면 빨리 드십시오.",
+  "cautions": [
+    "직사광선을 피하여 온도, 습도가 낮은 곳에 보관해 주시고, 개봉후 될수 있으면 빨리 드십시오."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 484,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "449 mg",
+        "percent": "22 %"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "72 g",
+        "percent": "22 %"
+      },
+      {
+        "name": "당류",
+        "amount": "11 g",
+        "percent": "11 %"
+      },
+      {
+        "name": "지방",
+        "amount": "19 g",
+        "percent": "36 %"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "1.7 g",
+        "percent": "11 %"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0 mg",
+        "percent": "0 %"
+      },
+      {
+        "name": "단백질",
+        "amount": "6 g",
+        "percent": "11 %"
+      }
+    ]
+  },
+  "maker": "해룩식품",
+  "importer": null,
+  "reportNo": "201001492021",
+  "packaging": "폴리프로필렌",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

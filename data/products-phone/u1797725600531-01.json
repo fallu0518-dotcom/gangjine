@@ -1,0 +1,27 @@
+{
+  "id": "u1797725600531-01",
+  "name": "찹쌀한과",
+  "foodType": "과자",
+  "topIngredients": [
+    "쌀",
+    "찹쌀",
+    "물엿"
+  ],
+  "ingredients": "쌀, 찹쌀, 물엿, 설탕, 식물성유지, 콩",
+  "allergens": [
+    "대두"
+  ],
+  "storage": "실온보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 1,
+    "rows": []
+  },
+  "maker": null,
+  "importer": null,
+  "reportNo": "197303320016",
+  "packaging": null,
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

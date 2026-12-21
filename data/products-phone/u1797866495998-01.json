@@ -1,0 +1,71 @@
+{
+  "id": "u1797866495998-01",
+  "name": "발효보리건빵",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루(밀:미국산,호주산)",
+    "설탕",
+    "쇼트닝[팜유(말레이시아산), d-토코페롤(혼합형)]"
+  ],
+  "ingredients": "밀가루(밀:미국산,호주산), 설탕, 쇼트닝[팜유(말레이시아산), d-토코페롤(혼합형)], 보리가루(국산), 산도조절제1, 정제소금, 이스트, 산도조절제2, 합성향료(바닐린), 효소제, 혼합제제(효모,밀가루)",
+  "allergens": [
+    "밀",
+    "대두"
+  ],
+  "storage": "직사광선 및 습기를 피해 진열하시고",
+  "cautions": [
+    "이 제품은 계란, 우유, 땅콩, 쇠고기를 사용한 제품과 같은 제조 시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 405,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "350mg",
+        "percent": "18%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "77g",
+        "percent": "24%"
+      },
+      {
+        "name": "당류",
+        "amount": "16g",
+        "percent": "16%"
+      },
+      {
+        "name": "지방",
+        "amount": "6g",
+        "percent": "11%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "3g",
+        "percent": "20%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "11g",
+        "percent": "20%"
+      }
+    ]
+  },
+  "maker": "(주)신흥제과",
+  "importer": null,
+  "reportNo": "19950464070154",
+  "packaging": "폴리프로필렌",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

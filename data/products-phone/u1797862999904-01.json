@@ -1,0 +1,74 @@
+{
+  "id": "u1797862999904-01",
+  "name": "바삭이",
+  "foodType": "과자(유처리제품)",
+  "topIngredients": [
+    "소맥분 77%(밀:호주산)",
+    "정제미강유 20%(태국산)",
+    "정제염 1%"
+  ],
+  "ingredients": "소맥분 77%(밀:호주산), 정제미강유 20%(태국산), 정제염 1%, 탄산수소나트륨 1%(팽창제), 베이킹파우더 0.592%(팽창제), 황색4호 0.1%, 황색5호 0.1%, 적색3호 0.097%, 혼합초록 0.1%(합성착색료), 사카린나트륨 0.008%(합성감미료), 차아황산나트륨 0.003%(표백제)",
+  "allergens": [
+    "땅콩",
+    "계란",
+    "호두",
+    "새우"
+  ],
+  "storage": "실온보관",
+  "cautions": [
+    "자연을 보호합시다.",
+    "빈 포장지는 반드시 휴지통에 넣어 주십시요."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 465,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "68g",
+        "percent": "21%"
+      },
+      {
+        "name": "당류",
+        "amount": "1g",
+        "percent": null
+      },
+      {
+        "name": "단백질",
+        "amount": "12g",
+        "percent": "20%"
+      },
+      {
+        "name": "지방",
+        "amount": "16g",
+        "percent": "32%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "5g",
+        "percent": "33%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "790mg",
+        "percent": "40%"
+      }
+    ]
+  },
+  "maker": "성남식품",
+  "importer": null,
+  "reportNo": "200701541371",
+  "packaging": "H,D",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

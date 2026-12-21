@@ -1,0 +1,68 @@
+{
+  "id": "u1797869282732-01",
+  "name": "고급전병",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루",
+    "설탕",
+    "식물성유지"
+  ],
+  "ingredients": "밀가루, 설탕, 식물성유지, 땅콩",
+  "allergens": [
+    "새우"
+  ],
+  "storage": "직사광선이나 습기를 피하고, 냉암소에 보관하십시오.",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 118,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "27g",
+        "percent": "8%"
+      },
+      {
+        "name": "단백질",
+        "amount": "1.5g",
+        "percent": "3%"
+      },
+      {
+        "name": "지방",
+        "amount": "1g",
+        "percent": "2%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "2mg",
+        "percent": "0%"
+      },
+      {
+        "name": "트랜스지방산",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "당류",
+        "amount": "18g",
+        "percent": "18%"
+      }
+    ]
+  },
+  "maker": "호 산 제 과",
+  "importer": null,
+  "reportNo": "20010311189",
+  "packaging": "P.E",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

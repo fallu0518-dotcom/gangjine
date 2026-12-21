@@ -1,0 +1,70 @@
+{
+  "id": "u1797869079261-01",
+  "name": "오란다",
+  "foodType": "스낵류(유탕처리식품)",
+  "topIngredients": [
+    "소맥분 (59%) (외국산:미국, 캐나다 등)",
+    "물엿 (15.9%) (외국산:헝가리, 세르비아, 러시아 등)",
+    "미강유 (태국산)"
+  ],
+  "ingredients": "소맥분(59%)(외국산:미국, 캐나다 등), 물엿(15.9%)(외국산:헝가리, 세르비아, 러시아 등), 미강유(태국산), 옥배유(외국산:헝가리, 세르비아, 러시아 등), 설탕, 호박씨(중국산), 식염(정제염)(국산), 이스트, 생강, 포도당, 베이킹파우더",
+  "allergens": [
+    "밀"
+  ],
+  "storage": "실온보관",
+  "cautions": [
+    "이 제품은 땅콩을 사용한 제품과 같은 제조 시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 140,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "35 mg",
+        "percent": "2%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "22 g",
+        "percent": "7%"
+      },
+      {
+        "name": "당류",
+        "amount": "7 g",
+        "percent": "7%"
+      },
+      {
+        "name": "지방",
+        "amount": "4.9 g",
+        "percent": "10%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "1 g",
+        "percent": "7%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "5 mg",
+        "percent": "2%"
+      },
+      {
+        "name": "단백질",
+        "amount": "2 g",
+        "percent": "3%"
+      }
+    ]
+  },
+  "maker": "영남제과",
+  "importer": null,
+  "reportNo": null,
+  "packaging": "폴리에틸렌수지(P.E)",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

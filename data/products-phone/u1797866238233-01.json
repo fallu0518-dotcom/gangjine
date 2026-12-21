@@ -1,0 +1,70 @@
+{
+  "id": "u1797866238233-01",
+  "name": "백옥강냉이",
+  "foodType": "과자",
+  "topIngredients": [
+    "옥수수 97%(미국산, 브라질산)",
+    "물엿 0.8%",
+    "탄산수소나트륨 0.4%(팽창제)"
+  ],
+  "ingredients": "옥수수 97%(미국산, 브라질산), 물엿 0.8%, 탄산수소나트륨 0.4%(팽창제), 설탕 1.8%, 식염 0.8%",
+  "allergens": [
+    "대두"
+  ],
+  "storage": "습기나 햇빛을 피하여 보관하여 주십시오.",
+  "cautions": [
+    "본 제품은 알레르기 유발물질 대두를 사용한 제품과 같은 제조시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 405.6,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "14mg",
+        "percent": null
+      },
+      {
+        "name": "탄수화물",
+        "amount": "85.3g",
+        "percent": null
+      },
+      {
+        "name": "당류",
+        "amount": "5.5g",
+        "percent": null
+      },
+      {
+        "name": "지방",
+        "amount": "3.6g",
+        "percent": null
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.5g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": null
+      },
+      {
+        "name": "단백질",
+        "amount": "8g",
+        "percent": null
+      }
+    ]
+  },
+  "maker": "태영식품",
+  "importer": null,
+  "reportNo": "2001060836412",
+  "packaging": "P. E",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

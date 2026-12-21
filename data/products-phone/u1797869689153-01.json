@@ -1,0 +1,73 @@
+{
+  "id": "u1797869689153-01",
+  "name": "미니전병",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루(밀 : 미국,호주)47.5%",
+    "설탕",
+    "포도당"
+  ],
+  "ingredients": "밀가루(밀 : 미국,호주)47.5%,설탕,포도당,식물성크림<식물성유지[팜유(말레시아)].유청분말[우유]>,마가린(대두),탄산수소암모늄,건파래(국산)0.6%,정제수",
+  "allergens": [
+    "계란",
+    "우유",
+    "땅콩",
+    "새우"
+  ],
+  "storage": "직사광선이나 습기를 피하고, 냉암소에 보관하십시오.",
+  "cautions": [
+    "*(땅콩,우유,밀,대두)에 민감한 반응이 있으신 분은 드시기 전에 원재료명을 확인하세요"
+  ],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 135,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "30g",
+        "percent": "12%"
+      },
+      {
+        "name": "단백질",
+        "amount": "2.3g",
+        "percent": "4%"
+      },
+      {
+        "name": "지방",
+        "amount": "1g",
+        "percent": "6%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "41mg",
+        "percent": "3%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.3g",
+        "percent": "6%"
+      },
+      {
+        "name": "당류",
+        "amount": "10g",
+        "percent": null
+      }
+    ]
+  },
+  "maker": "호산제과",
+  "importer": null,
+  "reportNo": "200103111896",
+  "packaging": "P.E",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

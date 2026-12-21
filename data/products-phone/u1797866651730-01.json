@@ -1,0 +1,70 @@
+{
+  "id": "u1797866651730-01",
+  "name": "구운 찰흑미강정",
+  "foodType": "과자",
+  "topIngredients": [
+    "찰흑미78%",
+    "맥아시럽",
+    "땅콩"
+  ],
+  "ingredients": "찰흑미78%, 맥아시럽, 땅콩, 설탕, 검은깨, 팜유",
+  "allergens": [
+    "땅콩"
+  ],
+  "storage": "직사광선을 피하고 서늘한 곳에 보관",
+  "cautions": [
+    "박스 판매 제품으로 낱개로 판매하지 않습니다."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 380.7,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "32mg",
+        "percent": "2%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "84.2g",
+        "percent": "26%"
+      },
+      {
+        "name": "당류",
+        "amount": "27.4g",
+        "percent": "27%"
+      },
+      {
+        "name": "지방",
+        "amount": "2.3g",
+        "percent": "4%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.2g",
+        "percent": "1%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "5.8g",
+        "percent": "11%"
+      }
+    ]
+  },
+  "maker": "Hebei Tangxiner Food Co., Ltd.",
+  "importer": "주식회사 송산제과",
+  "reportNo": null,
+  "packaging": "내포장-폴리에틸렌(PE)",
+  "shelfLifeMonths": 12,
+  "defaultWeightG": null
+}

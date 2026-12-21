@@ -1,0 +1,72 @@
+{
+  "id": "u1797868587825-01",
+  "name": "생강맛 전병",
+  "foodType": "과자",
+  "topIngredients": [
+    "밀가루",
+    "백설탕",
+    "계란"
+  ],
+  "ingredients": "밀가루(박력/미국,호주) 47.66%, 백설탕, 계란(국내산) 1.85%, 생강(중국산) 1.32%, 마가린(대두) 0.79%, 팽창제(중국산), 탄산수소암모늄(팽창제), 정제소금(국내산)",
+  "allergens": [
+    "밀",
+    "계란",
+    "대두"
+  ],
+  "storage": "직사광선을 피하고 온도와 습도가 낮은 곳에 보관하여 주십시오.",
+  "cautions": [
+    "본 제품은 땅콩을 사용한 제품과 같은 제조시설에서 제조하고 있습니다."
+  ],
+  "nutrition": {
+    "basisG": 30,
+    "kcal": 113,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "23 mg",
+        "percent": "1 %"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "26 g",
+        "percent": "8 %"
+      },
+      {
+        "name": "당류",
+        "amount": "17 g",
+        "percent": "17 %"
+      },
+      {
+        "name": "지방",
+        "amount": "0.3 g",
+        "percent": "1 %"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.2 g",
+        "percent": "1 %"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0 mg",
+        "percent": "0 %"
+      },
+      {
+        "name": "단백질",
+        "amount": "2 g",
+        "percent": "3 %"
+      }
+    ]
+  },
+  "maker": "영동제과",
+  "importer": null,
+  "reportNo": "200206076255",
+  "packaging": "폴리에틸렌",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

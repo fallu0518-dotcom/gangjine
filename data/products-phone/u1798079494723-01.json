@@ -1,0 +1,72 @@
+{
+  "id": "u1798079494723-01",
+  "name": "자색고구마칩",
+  "foodType": "과자(유탕처리제품)",
+  "topIngredients": [
+    "고구마 85%(원산지:인도네시아)",
+    "팜유14.3%",
+    "식염 0.5%"
+  ],
+  "ingredients": "고구마 85%(원산지:인도네시아),팜유14.3%,식염 0.5%,감미료(아세설팜칼륨)",
+  "allergens": [
+    "땅콩",
+    "계란",
+    "새우"
+  ],
+  "storage": "직사광선을 피하고 건냉한 곳에 보관",
+  "cautions": [
+    "-치아가 약하신 분은 주의해서 드시기 바랍니다.-"
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 505,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "85mg",
+        "percent": "4%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "75g",
+        "percent": "23%"
+      },
+      {
+        "name": "당류",
+        "amount": "7g",
+        "percent": "7%"
+      },
+      {
+        "name": "지방",
+        "amount": "26g",
+        "percent": "48%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "10g",
+        "percent": "66%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "5g",
+        "percent": "9%"
+      }
+    ]
+  },
+  "maker": "PT.HANA MANDIRI SEJAHTERA",
+  "importer": "(주)원푸드",
+  "reportNo": null,
+  "packaging": "종이상자(외면),PE(내면)",
+  "shelfLifeMonths": 18,
+  "defaultWeightG": null
+}

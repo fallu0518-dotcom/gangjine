@@ -1,13 +1,13 @@
 {
   "id": "u1797869282732-01",
-  "name": "고급전병",
+  "name": "쇼과전병",
   "foodType": "과자",
   "topIngredients": [
     "밀가루",
     "설탕",
     "식물성유지"
   ],
-  "ingredients": "밀가루, 설탕, 식물성유지, 땅콩",
+  "ingredients": "밀가루, 설탕, 식물성유지, 땅콩 생강",
   "allergens": [
     "새우"
   ],

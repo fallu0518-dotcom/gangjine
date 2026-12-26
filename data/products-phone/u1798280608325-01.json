@@ -1,0 +1,66 @@
+{
+  "id": "u1798280608325-01",
+  "name": "현미뻥튀기",
+  "foodType": "과자",
+  "topIngredients": [
+    "현미 99%(국산)",
+    "식염 0.96%",
+    "사카린나트륨 0.04%"
+  ],
+  "ingredients": "현미 99%(국산), 식염 0.96%, 사카린나트륨 0.04%",
+  "allergens": [],
+  "storage": "습기나 햇빛을 피해 보관해주십시오.",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 395.5,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "85.5g",
+        "percent": "27%"
+      },
+      {
+        "name": "당류",
+        "amount": "0.5g",
+        "percent": "1%"
+      },
+      {
+        "name": "단백질",
+        "amount": "9.3g",
+        "percent": "16%"
+      },
+      {
+        "name": "지방",
+        "amount": "1.9g",
+        "percent": "4%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.5g",
+        "percent": "3%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "69mg",
+        "percent": "4%"
+      }
+    ]
+  },
+  "maker": "영진식품",
+  "importer": null,
+  "reportNo": "2008013434520",
+  "packaging": "PE,PP",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

@@ -1,0 +1,71 @@
+{
+  "id": "u1798281628146-01",
+  "name": "자색고구마 뻥튀기",
+  "foodType": "과자",
+  "topIngredients": [
+    "자색고구마펠렛 99.66%",
+    "밀가루(미국) 94.4%",
+    "자색고구마가루(중국) 5%"
+  ],
+  "ingredients": "자색고구마펠렛 99.66%[밀가루(미국)94.4%,자색고구마가루(중국)5%,탄산수소나트륨0.3%,구연산(무수)0.2%,콩기름(대두유)0.1%],식염0.3%,사카린나트륨0.04%",
+  "allergens": [
+    "밀",
+    "대두"
+  ],
+  "storage": "실온보관",
+  "cautions": [
+    "습기나 햇빛을 피해 보관해 주십시오."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 375,
+    "rows": [
+      {
+        "name": "탄수화물",
+        "amount": "82g",
+        "percent": "25%"
+      },
+      {
+        "name": "당류",
+        "amount": "3g",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "11g",
+        "percent": "18%"
+      },
+      {
+        "name": "지방",
+        "amount": "0.5g",
+        "percent": "1%"
+      },
+      {
+        "name": "포화지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": "0%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": "0%"
+      },
+      {
+        "name": "나트륨",
+        "amount": "470mg",
+        "percent": "24%"
+      }
+    ]
+  },
+  "maker": "영진식품",
+  "importer": null,
+  "reportNo": "2008013434514",
+  "packaging": "PE, HD",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

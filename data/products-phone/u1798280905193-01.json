@@ -1,0 +1,70 @@
+{
+  "id": "u1798280905193-01",
+  "name": "돼지감자칩(신공항",
+  "foodType": "과자 (유탕처리제품)",
+  "topIngredients": [
+    "돼지감자칩분말90%[카사바분말(인도네시아)",
+    "타피오카전분(인도네시아)",
+    "마늘고추정제소금"
+  ],
+  "ingredients": "돼지감자칩분말90%[카사바분말(인도네시아), 타피오카전분(인도네시아), 마늘고추정제소금(인도네시아), 덱스트린분말(중국산), L-글루탐산나트륨(향미증진제), 산성피로인산나트륨, 수크랄로스(감미료)], 팜올레인유10%(말레이시아산)",
+  "allergens": [
+    "땅콩"
+  ],
+  "storage": "직사광선을 피하고 서늘하고 건조한 곳에 보관하십시오",
+  "cautions": [
+    "보관해 주시고 개봉 후 될 수 있으면 빨리 드십시오."
+  ],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 462,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "863 mg",
+        "percent": "43%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "78.71 g",
+        "percent": "24%"
+      },
+      {
+        "name": "당류",
+        "amount": "9 g",
+        "percent": "9%"
+      },
+      {
+        "name": "지방",
+        "amount": "15.89 g",
+        "percent": "29%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0.05 g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "6.75 g",
+        "percent": "45%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0 g",
+        "percent": "0%"
+      },
+      {
+        "name": "단백질",
+        "amount": "1.08 g",
+        "percent": "2%"
+      }
+    ]
+  },
+  "maker": "(주)진성앤푸드원",
+  "importer": null,
+  "reportNo": "2016030919839",
+  "packaging": "외부(종이박스), 내부(폴리에틸렌(PE))",
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}

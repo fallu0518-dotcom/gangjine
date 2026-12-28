@@ -1,0 +1,70 @@
+{
+  "id": "u1798429631481-01",
+  "name": "찹쌀떡",
+  "foodType": "과자",
+  "topIngredients": [
+    "찹쌀(국산) 40%",
+    "통팥앙금[살은팥(팥:외국산) 52.1%",
+    "설탕"
+  ],
+  "ingredients": "찹쌀(국산) 40%, 통팥앙금[살은팥(팥:외국산) 52.1%, 설탕, 정제수, 물엿] 27%, 설탕, 물엿, 맵쌀(국산) 5%, 찰옥수수전분(미국산), 옥수수전분(외국산), 천일염(국산), 밀가루(미국산, 호주산), 혼합제제(액상과당, 글리세린지방산에스테르, 프로필렌글리콜, 소르비탄지방산에스테르, 폴리소르베이트60, 주정, 자당지방산에스테르), 정제수",
+  "allergens": [
+    "대두",
+    "밀",
+    "함유"
+  ],
+  "storage": "냉장보관",
+  "cautions": [],
+  "nutrition": {
+    "basisG": 100,
+    "kcal": 291,
+    "rows": [
+      {
+        "name": "나트륨",
+        "amount": "234mg",
+        "percent": "12%"
+      },
+      {
+        "name": "탄수화물",
+        "amount": "67g",
+        "percent": "21%"
+      },
+      {
+        "name": "당류",
+        "amount": "32g",
+        "percent": "32%"
+      },
+      {
+        "name": "지방",
+        "amount": "1.4g",
+        "percent": "3%"
+      },
+      {
+        "name": "트랜스지방",
+        "amount": "0g",
+        "percent": null
+      },
+      {
+        "name": "포화지방",
+        "amount": "0.1g",
+        "percent": "1%"
+      },
+      {
+        "name": "콜레스테롤",
+        "amount": "0mg",
+        "percent": null
+      },
+      {
+        "name": "단백질",
+        "amount": "2.5g",
+        "percent": "5%"
+      }
+    ]
+  },
+  "maker": null,
+  "importer": null,
+  "reportNo": "2003-0288244-62",
+  "packaging": null,
+  "shelfLifeMonths": null,
+  "defaultWeightG": null
+}
